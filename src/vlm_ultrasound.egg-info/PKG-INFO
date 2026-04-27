@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: vlm-ultrasound
+Version: 0.1.0
+Summary: Vision-Language Models for Ultrasound Image Diagnosis
+Requires-Python: >=3.11
+Requires-Dist: torch>=2.0
+Requires-Dist: open-clip-torch
+Requires-Dist: torchvision
+Requires-Dist: scikit-learn
+Requires-Dist: scikit-fuzzy
+Requires-Dist: matplotlib
+Requires-Dist: seaborn
+Requires-Dist: pyyaml
+Requires-Dist: pillow
+Requires-Dist: numpy
+Requires-Dist: scipy
+Provides-Extra: dev
+Requires-Dist: ipython; extra == "dev"
+Requires-Dist: jupyter; extra == "dev"

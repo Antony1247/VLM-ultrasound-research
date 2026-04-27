@@ -1,0 +1,20 @@
+python src/experiments/run_gradcam.py       # E5
+python src/experiments/run_llm_prompts.py   # E6
+python src/experiments/run_dual_adapter.py  # E7
+python src/experiments/run_context_aware.py # E8
+python src/experiments/run_unsupervised.py  # E9
+python src/experiments/run_transfer.py      # E10
+
+
+python src/experiments/explore_gradcam.py       # E5
+python src/experiments/explore_llm_prompts.py   # E6
+python src/experiments/explore_dual_adapter.py  # E7
+python src/experiments/explore_context_aware.py # E8
+python src/experiments/explore_unsupervised.py  # E9
+python src/experiments/explore_transfer.py      # E10
+
+
+python src/mask_guided/run_patch_probe.py    # probe comparison + patch-text localization
+python src/mask_guided/run_mask_guided.py    # mask-guided adapter training
+
+python src/mask_guided/visualize.py

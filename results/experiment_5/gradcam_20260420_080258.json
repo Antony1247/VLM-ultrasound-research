@@ -1,0 +1,312 @@
+{
+  "per_seed": [
+    {
+      "seed": 0,
+      "biomedclip": {
+        "n_images": 129,
+        "mean_iou": 0.005864008718087375,
+        "mean_dice": 0.01147100257886969,
+        "pointing_game_acc": 0.3643410852713178,
+        "correct_iou": 0.006972674738637146,
+        "incorrect_iou": 0.003863589594051916,
+        "per_class_iou": {
+          "benign": 0.00726479240265452,
+          "malignant": 0.0029623853714839986,
+          "normal": null
+        }
+      },
+      "resnet": {
+        "n_images": 129,
+        "mean_iou": 0.09854141723795105,
+        "mean_dice": 0.1623441845011986,
+        "pointing_game_acc": 0.23255813953488372,
+        "correct_iou": 0.11320075856678126,
+        "incorrect_iou": 0.0720908665794096,
+        "per_class_iou": {
+          "benign": 0.10430309265491522,
+          "malignant": 0.08660651815995382,
+          "normal": null
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "biomedclip": {
+        "n_images": 129,
+        "mean_iou": 0.005695330952717902,
+        "mean_dice": 0.011177511949532275,
+        "pointing_game_acc": 0.3953488372093023,
+        "correct_iou": 0.007515031175336452,
+        "incorrect_iou": 0.0031679695324143614,
+        "per_class_iou": {
+          "benign": 0.007100851782869109,
+          "malignant": 0.002783894947404686,
+          "normal": null
+        }
+      },
+      "resnet": {
+        "n_images": 129,
+        "mean_iou": 0.08564597821546341,
+        "mean_dice": 0.1388480895268505,
+        "pointing_game_acc": 0.17054263565891473,
+        "correct_iou": 0.1226205735148975,
+        "incorrect_iou": 0.03429237363291608,
+        "per_class_iou": {
+          "benign": 0.06691410968938946,
+          "malignant": 0.12444770587661662,
+          "normal": null
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "biomedclip": {
+        "n_images": 129,
+        "mean_iou": 0.005928809593124537,
+        "mean_dice": 0.011641033658441246,
+        "pointing_game_acc": 0.37209302325581395,
+        "correct_iou": 0.007700087415077529,
+        "incorrect_iou": 0.002386253949218553,
+        "per_class_iou": {
+          "benign": 0.007302579558650061,
+          "malignant": 0.00308314323596452,
+          "normal": null
+        }
+      },
+      "resnet": {
+        "n_images": 129,
+        "mean_iou": 0.09870007044144916,
+        "mean_dice": 0.159901650866503,
+        "pointing_game_acc": 0.17829457364341086,
+        "correct_iou": 0.1261702041134623,
+        "incorrect_iou": 0.04375980309742286,
+        "per_class_iou": {
+          "benign": 0.11861395640680406,
+          "malignant": 0.05744987808464262,
+          "normal": null
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "biomedclip": {
+        "n_images": 129,
+        "mean_iou": 0.005930907035945344,
+        "mean_dice": 0.011622124712386703,
+        "pointing_game_acc": 0.3333333333333333,
+        "correct_iou": 0.007551063353737932,
+        "incorrect_iou": 0.0029066152427325138,
+        "per_class_iou": {
+          "benign": 0.007360432820381587,
+          "malignant": 0.0029697464824702683,
+          "normal": null
+        }
+      },
+      "resnet": {
+        "n_images": 129,
+        "mean_iou": 0.11311379284567526,
+        "mean_dice": 0.18475550034261431,
+        "pointing_game_acc": 0.29457364341085274,
+        "correct_iou": 0.13896176557468504,
+        "incorrect_iou": 0.06486424375152369,
+        "per_class_iou": {
+          "benign": 0.10387647681654416,
+          "malignant": 0.1322482331917325,
+          "normal": null
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "biomedclip": {
+        "n_images": 129,
+        "mean_iou": 0.005137379664565365,
+        "mean_dice": 0.010095095529499588,
+        "pointing_game_acc": 0.3178294573643411,
+        "correct_iou": 0.00576123913494913,
+        "incorrect_iou": 0.003932196596778546,
+        "per_class_iou": {
+          "benign": 0.006197972683286276,
+          "malignant": 0.0029404369829291897,
+          "normal": null
+        }
+      },
+      "resnet": {
+        "n_images": 129,
+        "mean_iou": 0.07610016670334986,
+        "mean_dice": 0.1272226650055258,
+        "pointing_game_acc": 0.1937984496124031,
+        "correct_iou": 0.10207782955587175,
+        "incorrect_iou": 0.025916045283705277,
+        "per_class_iou": {
+          "benign": 0.06434110256509029,
+          "malignant": 0.10045822813260183,
+          "normal": null
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "biomedclip": {
+        "n_images": 129,
+        "mean_iou": 0.005178916727256821,
+        "mean_dice": 0.010189929616851588,
+        "pointing_game_acc": 0.3953488372093023,
+        "correct_iou": 0.005727937334682015,
+        "incorrect_iou": 0.004391641893967864,
+        "per_class_iou": {
+          "benign": 0.006333846528127148,
+          "malignant": 0.002786562139739717,
+          "normal": null
+        }
+      },
+      "resnet": {
+        "n_images": 129,
+        "mean_iou": 0.11205052392165063,
+        "mean_dice": 0.17832377883291298,
+        "pointing_game_acc": 0.26356589147286824,
+        "correct_iou": 0.15997309258087566,
+        "incorrect_iou": 0.04333136886313929,
+        "per_class_iou": {
+          "benign": 0.09955596527588388,
+          "malignant": 0.13793210968788175,
+          "normal": null
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "biomedclip": {
+        "n_images": 129,
+        "mean_iou": 0.004493060980000654,
+        "mean_dice": 0.0088245882875565,
+        "pointing_game_acc": 0.32558139534883723,
+        "correct_iou": 0.0052129217468879704,
+        "incorrect_iou": 0.0032371336845802277,
+        "per_class_iou": {
+          "benign": 0.005341393040274665,
+          "malignant": 0.0027358017122902003,
+          "normal": null
+        }
+      },
+      "resnet": {
+        "n_images": 129,
+        "mean_iou": 0.10638248753873328,
+        "mean_dice": 0.16911847989716294,
+        "pointing_game_acc": 0.20930232558139536,
+        "correct_iou": 0.1346451508869974,
+        "incorrect_iou": 0.057073159994953285,
+        "per_class_iou": {
+          "benign": 0.08793434726235076,
+          "malignant": 0.14459649239695418,
+          "normal": null
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "biomedclip": {
+        "n_images": 129,
+        "mean_iou": 0.005569564766284274,
+        "mean_dice": 0.010914003184725983,
+        "pointing_game_acc": 0.3798449612403101,
+        "correct_iou": 0.00660256680836397,
+        "incorrect_iou": 0.003001019148140159,
+        "per_class_iou": {
+          "benign": 0.006820606437904159,
+          "malignant": 0.0029781213036430797,
+          "normal": null
+        }
+      },
+      "resnet": {
+        "n_images": 129,
+        "mean_iou": 0.09827358977469944,
+        "mean_dice": 0.15784906258578443,
+        "pointing_game_acc": 0.20155038759689922,
+        "correct_iou": 0.11168762579504138,
+        "incorrect_iou": 0.0649197704808763,
+        "per_class_iou": {
+          "benign": 0.0942000875290848,
+          "malignant": 0.10671155871204396,
+          "normal": null
+        }
+      }
+    },
+    {
+      "seed": 8,
+      "biomedclip": {
+        "n_images": 129,
+        "mean_iou": 0.005841146016824329,
+        "mean_dice": 0.01144297946116365,
+        "pointing_game_acc": 0.34108527131782945,
+        "correct_iou": 0.0073624885389945716,
+        "incorrect_iou": 0.0032738805106620437,
+        "per_class_iou": {
+          "benign": 0.007145145031748024,
+          "malignant": 0.0031400052001966726,
+          "normal": null
+        }
+      },
+      "resnet": {
+        "n_images": 129,
+        "mean_iou": 0.12016717827924159,
+        "mean_dice": 0.19088470974669577,
+        "pointing_game_acc": 0.26356589147286824,
+        "correct_iou": 0.1360458124386043,
+        "incorrect_iou": 0.09337198313531703,
+        "per_class_iou": {
+          "benign": 0.10879692613325614,
+          "malignant": 0.1437198434387829,
+          "normal": null
+        }
+      }
+    },
+    {
+      "seed": 9,
+      "biomedclip": {
+        "n_images": 129,
+        "mean_iou": 0.004784171459318352,
+        "mean_dice": 0.009403741904254628,
+        "pointing_game_acc": 0.3953488372093023,
+        "correct_iou": 0.005867845610438158,
+        "incorrect_iou": 0.0022833849567341813,
+        "per_class_iou": {
+          "benign": 0.0058633338105867445,
+          "malignant": 0.002548763731690965,
+          "normal": null
+        }
+      },
+      "resnet": {
+        "n_images": 129,
+        "mean_iou": 0.06681919534895814,
+        "mean_dice": 0.10882449966089448,
+        "pointing_game_acc": 0.20930232558139536,
+        "correct_iou": 0.07018533364214193,
+        "incorrect_iou": 0.05905118390314945,
+        "per_class_iou": {
+          "benign": 0.061202141989641634,
+          "malignant": 0.07845452016468524,
+          "normal": null
+        }
+      }
+    }
+  ],
+  "aggregated": {
+    "biomedclip": {
+      "mean_iou": 0.0054423295914124955,
+      "std_iou": 0.0004887842914119461,
+      "mean_dice": 0.010678201088328185,
+      "pointing_game_acc": 0.362015503875969,
+      "correct_iou": 0.006627385585710487,
+      "incorrect_iou": 0.003244368510928036
+    },
+    "resnet": {
+      "mean_iou": 0.0975794400307172,
+      "std_iou": 0.016096739899593315,
+      "mean_dice": 0.15780726209661428,
+      "pointing_game_acc": 0.22170542635658913,
+      "correct_iou": 0.12155681466693584,
+      "incorrect_iou": 0.055867079872241286
+    }
+  }
+}

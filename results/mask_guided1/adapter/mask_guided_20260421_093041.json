@@ -1,0 +1,169 @@
+{
+  "per_seed": [
+    {
+      "seed": 0,
+      "cls_probe": {
+        "accuracy": 0.6730769230769231,
+        "per_class_accuracy": {
+          "0": 0.632183908045977,
+          "1": 0.6666666666666666,
+          "2": 0.8148148148148148
+        }
+      },
+      "dual_adapter": {
+        "accuracy": 0.5
+      },
+      "mask_guided": {
+        "accuracy": 0.6217948717948718,
+        "localization": {
+          "n_images": 129,
+          "mean_iou": 0.35665444436354576,
+          "std_iou": 0.2794405690549265,
+          "mean_dice": 0.46039776131150134,
+          "pointing_game_acc": 0.7829457364341085
+        },
+        "final_loss": {
+          "total": 0.40912240743637085,
+          "cls": 0.2720215916633606,
+          "loc": 0.13710081577301025
+        }
+      },
+      "mask_guided_combined": {
+        "accuracy": 0.6602564102564102,
+        "blend_weight": 0.49723151326179504,
+        "final_loss": {
+          "total": 0.1286803036928177,
+          "cls": 0.003877498907968402,
+          "loc": 0.12480279803276062,
+          "blend_weight": 0.49723151326179504
+        },
+        "cls_only_accuracy": 0.48717948717948717,
+        "localization": {
+          "n_images": 129,
+          "mean_iou": 0.38596703561898715,
+          "mean_dice": 0.49492397659870074,
+          "pointing_game_acc": 0.7984496124031008
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "cls_probe": {
+        "accuracy": 0.6346153846153846,
+        "per_class_accuracy": {
+          "0": 0.6091954022988506,
+          "1": 0.5238095238095238,
+          "2": 0.8888888888888888
+        }
+      },
+      "dual_adapter": {
+        "accuracy": 0.5192307692307693
+      },
+      "mask_guided": {
+        "accuracy": 0.6538461538461539,
+        "localization": {
+          "n_images": 129,
+          "mean_iou": 0.3720552959546478,
+          "std_iou": 0.2761721938841195,
+          "mean_dice": 0.47967802271819554,
+          "pointing_game_acc": 0.7984496124031008
+        },
+        "final_loss": {
+          "total": 0.38448721170425415,
+          "cls": 0.2839418947696686,
+          "loc": 0.10054530948400497
+        }
+      },
+      "mask_guided_combined": {
+        "accuracy": 0.6602564102564102,
+        "blend_weight": 0.4971903860569,
+        "final_loss": {
+          "total": 0.11986295878887177,
+          "cls": 0.003662019269540906,
+          "loc": 0.11620093882083893,
+          "blend_weight": 0.4971903860569
+        },
+        "cls_only_accuracy": 0.6153846153846154,
+        "localization": {
+          "n_images": 129,
+          "mean_iou": 0.3607472597901784,
+          "mean_dice": 0.4705015203358823,
+          "pointing_game_acc": 0.7906976744186046
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "cls_probe": {
+        "accuracy": 0.7115384615384616,
+        "per_class_accuracy": {
+          "0": 0.6781609195402298,
+          "1": 0.6428571428571429,
+          "2": 0.9259259259259259
+        }
+      },
+      "dual_adapter": {
+        "accuracy": 0.48717948717948717
+      },
+      "mask_guided": {
+        "accuracy": 0.6474358974358975,
+        "localization": {
+          "n_images": 129,
+          "mean_iou": 0.37073652631952664,
+          "std_iou": 0.27924886458906895,
+          "mean_dice": 0.47566183922435534,
+          "pointing_game_acc": 0.8294573643410853
+        },
+        "final_loss": {
+          "total": 0.4006262421607971,
+          "cls": 0.26099640130996704,
+          "loc": 0.13962984085083008
+        }
+      },
+      "mask_guided_combined": {
+        "accuracy": 0.6538461538461539,
+        "blend_weight": 0.49704378843307495,
+        "final_loss": {
+          "total": 0.1460534632205963,
+          "cls": 0.004540927708148956,
+          "loc": 0.14151252806186676,
+          "blend_weight": 0.49704378843307495
+        },
+        "cls_only_accuracy": 0.6410256410256411,
+        "localization": {
+          "n_images": 129,
+          "mean_iou": 0.35021514181058727,
+          "mean_dice": 0.4575496233048696,
+          "pointing_game_acc": 0.8217054263565892
+        }
+      }
+    }
+  ],
+  "aggregated": {
+    "cls_probe": {
+      "mean_accuracy": 0.673076923076923,
+      "std_accuracy": 0.03140371465106641
+    },
+    "dual_adapter": {
+      "mean_accuracy": 0.5021367521367521,
+      "std_accuracy": 0.013171824792668775
+    },
+    "mask_guided": {
+      "mean_accuracy": 0.641025641025641,
+      "std_accuracy": 0.013847736535059533
+    },
+    "mask_guided_combined": {
+      "mean_accuracy": 0.6581196581196581,
+      "std_accuracy": 0.0030218238512245512,
+      "mean_blend_weight": 0.49715522925059
+    },
+    "mask_guided_localization": {
+      "mean_iou": 0.3664820888792401,
+      "std_iou": 0.006970018454436196
+    },
+    "mask_guided_combined_localization": {
+      "mean_iou": 0.36564314573991763,
+      "std_iou": 0.015000594480362341
+    }
+  }
+}

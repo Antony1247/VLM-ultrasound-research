@@ -1,0 +1,2036 @@
+{
+  "full": {
+    "seeds": [
+      {
+        "seed": 0,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 105,
+          "argmax_incorrect": 51,
+          "argmax_accuracy": 0.6730769230769231,
+          "incorrect_flagged_indeterminate": 17,
+          "incorrect_flagged_pct": 0.3333333333333333,
+          "correct_confident": 78,
+          "correct_confident_pct": 0.7428571428571429
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 56,
+            "correct_pct": 0.6436781609195402,
+            "indeterminate": 31,
+            "indeterminate_pct": 0.3563218390804598,
+            "distribution": {
+              "likely_benign": 1,
+              "probably_benign": 55,
+              "indeterminate": 31,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 8,
+            "indeterminate_pct": 0.19047619047619047,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 34,
+              "indeterminate": 8,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 22,
+            "correct_pct": 0.8148148148148148,
+            "indeterminate": 5,
+            "indeterminate_pct": 0.18518518518518517,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 22,
+              "indeterminate": 5,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3759884632478962,
+          "std": 0.04389999070823744,
+          "min": 0.12695118024704327,
+          "max": 0.5
+        }
+      },
+      {
+        "seed": 1,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 99,
+          "argmax_incorrect": 57,
+          "argmax_accuracy": 0.6346153846153846,
+          "incorrect_flagged_indeterminate": 26,
+          "incorrect_flagged_pct": 0.45614035087719296,
+          "correct_confident": 64,
+          "correct_confident_pct": 0.6464646464646465
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 44,
+            "correct_pct": 0.5057471264367817,
+            "indeterminate": 43,
+            "indeterminate_pct": 0.4942528735632184,
+            "distribution": {
+              "likely_benign": 2,
+              "probably_benign": 42,
+              "indeterminate": 43,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 9,
+            "indeterminate_pct": 0.21428571428571427,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 33,
+              "indeterminate": 9,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 18,
+            "correct_pct": 0.6666666666666666,
+            "indeterminate": 9,
+            "indeterminate_pct": 0.3333333333333333,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 18,
+              "indeterminate": 9,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.38315008020560554,
+          "std": 0.04938960221941785,
+          "min": 0.11355796704233766,
+          "max": 0.5000000000000001
+        }
+      },
+      {
+        "seed": 2,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 111,
+          "argmax_incorrect": 45,
+          "argmax_accuracy": 0.7115384615384616,
+          "incorrect_flagged_indeterminate": 21,
+          "incorrect_flagged_pct": 0.4666666666666667,
+          "correct_confident": 58,
+          "correct_confident_pct": 0.5225225225225225
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 41,
+            "correct_pct": 0.47126436781609193,
+            "indeterminate": 44,
+            "indeterminate_pct": 0.5057471264367817,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 41,
+              "indeterminate": 44,
+              "suspicious": 2,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 20,
+            "indeterminate_pct": 0.47619047619047616,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 22,
+              "indeterminate": 20,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 17,
+            "correct_pct": 0.6296296296296297,
+            "indeterminate": 10,
+            "indeterminate_pct": 0.37037037037037035,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 17,
+              "indeterminate": 10,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.4010350451975385,
+          "std": 0.06328478812004708,
+          "min": 0.3,
+          "max": 0.6499272687395301
+        }
+      },
+      {
+        "seed": 3,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 107,
+          "argmax_incorrect": 49,
+          "argmax_accuracy": 0.6858974358974359,
+          "incorrect_flagged_indeterminate": 18,
+          "incorrect_flagged_pct": 0.3673469387755102,
+          "correct_confident": 77,
+          "correct_confident_pct": 0.719626168224299
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 56,
+            "correct_pct": 0.6436781609195402,
+            "indeterminate": 31,
+            "indeterminate_pct": 0.3563218390804598,
+            "distribution": {
+              "likely_benign": 1,
+              "probably_benign": 55,
+              "indeterminate": 31,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 10,
+            "indeterminate_pct": 0.23809523809523808,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 32,
+              "indeterminate": 10,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 20,
+            "correct_pct": 0.7407407407407407,
+            "indeterminate": 7,
+            "indeterminate_pct": 0.25925925925925924,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 20,
+              "indeterminate": 7,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.37506468753756134,
+          "std": 0.05273572207461513,
+          "min": 0.11853327395535675,
+          "max": 0.5000000000000002
+        }
+      },
+      {
+        "seed": 4,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 106,
+          "argmax_incorrect": 50,
+          "argmax_accuracy": 0.6794871794871795,
+          "incorrect_flagged_indeterminate": 13,
+          "incorrect_flagged_pct": 0.26,
+          "correct_confident": 74,
+          "correct_confident_pct": 0.6981132075471698
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 65,
+            "correct_pct": 0.7471264367816092,
+            "indeterminate": 22,
+            "indeterminate_pct": 0.25287356321839083,
+            "distribution": {
+              "likely_benign": 1,
+              "probably_benign": 64,
+              "indeterminate": 22,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 17,
+            "indeterminate_pct": 0.40476190476190477,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 25,
+              "indeterminate": 17,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 21,
+            "correct_pct": 0.7777777777777778,
+            "indeterminate": 6,
+            "indeterminate_pct": 0.2222222222222222,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 21,
+              "indeterminate": 6,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3793955578283584,
+          "std": 0.050119747734090656,
+          "min": 0.14125741227374966,
+          "max": 0.5000000000000002
+        }
+      },
+      {
+        "seed": 5,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 101,
+          "argmax_incorrect": 55,
+          "argmax_accuracy": 0.6474358974358975,
+          "incorrect_flagged_indeterminate": 26,
+          "incorrect_flagged_pct": 0.4727272727272727,
+          "correct_confident": 55,
+          "correct_confident_pct": 0.5445544554455446
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 45,
+            "correct_pct": 0.5172413793103449,
+            "indeterminate": 42,
+            "indeterminate_pct": 0.4827586206896552,
+            "distribution": {
+              "likely_benign": 1,
+              "probably_benign": 44,
+              "indeterminate": 42,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 20,
+            "indeterminate_pct": 0.47619047619047616,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 22,
+              "indeterminate": 20,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 17,
+            "correct_pct": 0.6296296296296297,
+            "indeterminate": 10,
+            "indeterminate_pct": 0.37037037037037035,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 17,
+              "indeterminate": 10,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3921808011360787,
+          "std": 0.05174724206978704,
+          "min": 0.18874799197290393,
+          "max": 0.5000000000000002
+        }
+      },
+      {
+        "seed": 6,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 106,
+          "argmax_incorrect": 50,
+          "argmax_accuracy": 0.6794871794871795,
+          "incorrect_flagged_indeterminate": 20,
+          "incorrect_flagged_pct": 0.4,
+          "correct_confident": 59,
+          "correct_confident_pct": 0.5566037735849056
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 45,
+            "correct_pct": 0.5172413793103449,
+            "indeterminate": 40,
+            "indeterminate_pct": 0.45977011494252873,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 45,
+              "indeterminate": 40,
+              "suspicious": 2,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 18,
+            "indeterminate_pct": 0.42857142857142855,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 24,
+              "indeterminate": 18,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 18,
+            "correct_pct": 0.6666666666666666,
+            "indeterminate": 9,
+            "indeterminate_pct": 0.3333333333333333,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 18,
+              "indeterminate": 9,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.40151937755427175,
+          "std": 0.05597352722584558,
+          "min": 0.30000000000000004,
+          "max": 0.6494029790951911
+        }
+      },
+      {
+        "seed": 7,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 114,
+          "argmax_incorrect": 42,
+          "argmax_accuracy": 0.7307692307692307,
+          "incorrect_flagged_indeterminate": 10,
+          "incorrect_flagged_pct": 0.23809523809523808,
+          "correct_confident": 65,
+          "correct_confident_pct": 0.5701754385964912
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 53,
+            "correct_pct": 0.6091954022988506,
+            "indeterminate": 33,
+            "indeterminate_pct": 0.3793103448275862,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 53,
+              "indeterminate": 33,
+              "suspicious": 1,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 21,
+            "indeterminate_pct": 0.5,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 21,
+              "indeterminate": 21,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 22,
+            "correct_pct": 0.8148148148148148,
+            "indeterminate": 5,
+            "indeterminate_pct": 0.18518518518518517,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 22,
+              "indeterminate": 5,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3981407759534002,
+          "std": 0.051309575907445976,
+          "min": 0.3000000000000001,
+          "max": 0.6326640683909236
+        }
+      },
+      {
+        "seed": 8,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 105,
+          "argmax_incorrect": 51,
+          "argmax_accuracy": 0.6730769230769231,
+          "incorrect_flagged_indeterminate": 18,
+          "incorrect_flagged_pct": 0.35294117647058826,
+          "correct_confident": 69,
+          "correct_confident_pct": 0.6571428571428571
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 51,
+            "correct_pct": 0.5862068965517241,
+            "indeterminate": 36,
+            "indeterminate_pct": 0.41379310344827586,
+            "distribution": {
+              "likely_benign": 2,
+              "probably_benign": 49,
+              "indeterminate": 36,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 6,
+            "indeterminate_pct": 0.14285714285714285,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 36,
+              "indeterminate": 6,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 15,
+            "correct_pct": 0.5555555555555556,
+            "indeterminate": 12,
+            "indeterminate_pct": 0.4444444444444444,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 15,
+              "indeterminate": 12,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.376196554858699,
+          "std": 0.04729056420532776,
+          "min": 0.11914498306734544,
+          "max": 0.4852144592979934
+        }
+      },
+      {
+        "seed": 9,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 111,
+          "argmax_incorrect": 45,
+          "argmax_accuracy": 0.7115384615384616,
+          "incorrect_flagged_indeterminate": 17,
+          "incorrect_flagged_pct": 0.37777777777777777,
+          "correct_confident": 67,
+          "correct_confident_pct": 0.6036036036036037
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 50,
+            "correct_pct": 0.5747126436781609,
+            "indeterminate": 36,
+            "indeterminate_pct": 0.41379310344827586,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 50,
+              "indeterminate": 36,
+              "suspicious": 1,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 18,
+            "indeterminate_pct": 0.42857142857142855,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 24,
+              "indeterminate": 18,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 20,
+            "correct_pct": 0.7407407407407407,
+            "indeterminate": 7,
+            "indeterminate_pct": 0.25925925925925924,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 20,
+              "indeterminate": 7,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3930225437977855,
+          "std": 0.05745133095038864,
+          "min": 0.29999999999999993,
+          "max": 0.6202125944971408
+        }
+      }
+    ],
+    "aggregated": {
+      "flagged_pct": {
+        "mean": 0.372502875472358,
+        "ci_lower": 0.31440819158491584,
+        "ci_upper": 0.43059755935980015
+      },
+      "confident_pct": {
+        "mean": 0.6261663815989182,
+        "ci_lower": 0.5703537945009485,
+        "ci_upper": 0.681978968696888
+      }
+    },
+    "alignment": {
+      "benign": {
+        "total": 870,
+        "distribution": {
+          "likely_benign": 8,
+          "probably_benign": 498,
+          "indeterminate": 358,
+          "suspicious": 6,
+          "highly_suspicious": 0
+        }
+      },
+      "malignant": {
+        "total": 420,
+        "distribution": {
+          "likely_benign": 0,
+          "probably_benign": 273,
+          "indeterminate": 147,
+          "suspicious": 0,
+          "highly_suspicious": 0
+        }
+      },
+      "normal": {
+        "total": 270,
+        "distribution": {
+          "likely_benign": 0,
+          "probably_benign": 190,
+          "indeterminate": 80,
+          "suspicious": 0,
+          "highly_suspicious": 0
+        }
+      }
+    }
+  },
+  "no_benign": {
+    "seeds": [
+      {
+        "seed": 0,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 105,
+          "argmax_incorrect": 51,
+          "argmax_accuracy": 0.6730769230769231,
+          "incorrect_flagged_indeterminate": 17,
+          "incorrect_flagged_pct": 0.3333333333333333,
+          "correct_confident": 78,
+          "correct_confident_pct": 0.7428571428571429
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 56,
+            "correct_pct": 0.6436781609195402,
+            "indeterminate": 31,
+            "indeterminate_pct": 0.3563218390804598,
+            "distribution": {
+              "likely_benign": 2,
+              "probably_benign": 54,
+              "indeterminate": 31,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 8,
+            "indeterminate_pct": 0.19047619047619047,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 34,
+              "indeterminate": 8,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 22,
+            "correct_pct": 0.8148148148148148,
+            "indeterminate": 5,
+            "indeterminate_pct": 0.18518518518518517,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 22,
+              "indeterminate": 5,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3755612225150752,
+          "std": 0.04543384672905682,
+          "min": 0.10849322097117661,
+          "max": 0.5
+        }
+      },
+      {
+        "seed": 1,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 99,
+          "argmax_incorrect": 57,
+          "argmax_accuracy": 0.6346153846153846,
+          "incorrect_flagged_indeterminate": 26,
+          "incorrect_flagged_pct": 0.45614035087719296,
+          "correct_confident": 64,
+          "correct_confident_pct": 0.6464646464646465
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 44,
+            "correct_pct": 0.5057471264367817,
+            "indeterminate": 43,
+            "indeterminate_pct": 0.4942528735632184,
+            "distribution": {
+              "likely_benign": 2,
+              "probably_benign": 42,
+              "indeterminate": 43,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 9,
+            "indeterminate_pct": 0.21428571428571427,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 33,
+              "indeterminate": 9,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 18,
+            "correct_pct": 0.6666666666666666,
+            "indeterminate": 9,
+            "indeterminate_pct": 0.3333333333333333,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 18,
+              "indeterminate": 9,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.38294281564419763,
+          "std": 0.050398526966853256,
+          "min": 0.10238575339932923,
+          "max": 0.5000000000000001
+        }
+      },
+      {
+        "seed": 2,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 111,
+          "argmax_incorrect": 45,
+          "argmax_accuracy": 0.7115384615384616,
+          "incorrect_flagged_indeterminate": 21,
+          "incorrect_flagged_pct": 0.4666666666666667,
+          "correct_confident": 59,
+          "correct_confident_pct": 0.5315315315315315
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 43,
+            "correct_pct": 0.4942528735632184,
+            "indeterminate": 43,
+            "indeterminate_pct": 0.4942528735632184,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 43,
+              "indeterminate": 43,
+              "suspicious": 1,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 20,
+            "indeterminate_pct": 0.47619047619047616,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 22,
+              "indeterminate": 20,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 17,
+            "correct_pct": 0.6296296296296297,
+            "indeterminate": 10,
+            "indeterminate_pct": 0.37037037037037035,
+            "distribution": {
+              "likely_benign": 1,
+              "probably_benign": 16,
+              "indeterminate": 10,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.39567496277034525,
+          "std": 0.06469779487885613,
+          "min": 0.17894884675926043,
+          "max": 0.6182990566845434
+        }
+      },
+      {
+        "seed": 3,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 107,
+          "argmax_incorrect": 49,
+          "argmax_accuracy": 0.6858974358974359,
+          "incorrect_flagged_indeterminate": 18,
+          "incorrect_flagged_pct": 0.3673469387755102,
+          "correct_confident": 77,
+          "correct_confident_pct": 0.719626168224299
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 56,
+            "correct_pct": 0.6436781609195402,
+            "indeterminate": 31,
+            "indeterminate_pct": 0.3563218390804598,
+            "distribution": {
+              "likely_benign": 1,
+              "probably_benign": 55,
+              "indeterminate": 31,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 10,
+            "indeterminate_pct": 0.23809523809523808,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 32,
+              "indeterminate": 10,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 20,
+            "correct_pct": 0.7407407407407407,
+            "indeterminate": 7,
+            "indeterminate_pct": 0.25925925925925924,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 20,
+              "indeterminate": 7,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3748105217829559,
+          "std": 0.053559979837980214,
+          "min": 0.10494467472601873,
+          "max": 0.5000000000000002
+        }
+      },
+      {
+        "seed": 4,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 106,
+          "argmax_incorrect": 50,
+          "argmax_accuracy": 0.6794871794871795,
+          "incorrect_flagged_indeterminate": 13,
+          "incorrect_flagged_pct": 0.26,
+          "correct_confident": 74,
+          "correct_confident_pct": 0.6981132075471698
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 65,
+            "correct_pct": 0.7471264367816092,
+            "indeterminate": 22,
+            "indeterminate_pct": 0.25287356321839083,
+            "distribution": {
+              "likely_benign": 1,
+              "probably_benign": 64,
+              "indeterminate": 22,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 17,
+            "indeterminate_pct": 0.40476190476190477,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 25,
+              "indeterminate": 17,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 21,
+            "correct_pct": 0.7777777777777778,
+            "indeterminate": 6,
+            "indeterminate_pct": 0.2222222222222222,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 21,
+              "indeterminate": 6,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3787310908752662,
+          "std": 0.05187901460906912,
+          "min": 0.11315670596652302,
+          "max": 0.5000000000000002
+        }
+      },
+      {
+        "seed": 5,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 101,
+          "argmax_incorrect": 55,
+          "argmax_accuracy": 0.6474358974358975,
+          "incorrect_flagged_indeterminate": 26,
+          "incorrect_flagged_pct": 0.4727272727272727,
+          "correct_confident": 57,
+          "correct_confident_pct": 0.5643564356435643
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 47,
+            "correct_pct": 0.5402298850574713,
+            "indeterminate": 40,
+            "indeterminate_pct": 0.45977011494252873,
+            "distribution": {
+              "likely_benign": 1,
+              "probably_benign": 46,
+              "indeterminate": 40,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 20,
+            "indeterminate_pct": 0.47619047619047616,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 22,
+              "indeterminate": 20,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 17,
+            "correct_pct": 0.6296296296296297,
+            "indeterminate": 10,
+            "indeterminate_pct": 0.37037037037037035,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 17,
+              "indeterminate": 10,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3888888890510661,
+          "std": 0.05350783598832388,
+          "min": 0.13151934307546684,
+          "max": 0.5000000000000002
+        }
+      },
+      {
+        "seed": 6,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 106,
+          "argmax_incorrect": 50,
+          "argmax_accuracy": 0.6794871794871795,
+          "incorrect_flagged_indeterminate": 20,
+          "incorrect_flagged_pct": 0.4,
+          "correct_confident": 61,
+          "correct_confident_pct": 0.5754716981132075
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 49,
+            "correct_pct": 0.5632183908045977,
+            "indeterminate": 38,
+            "indeterminate_pct": 0.4367816091954023,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 49,
+              "indeterminate": 38,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 18,
+            "indeterminate_pct": 0.42857142857142855,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 24,
+              "indeterminate": 18,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 18,
+            "correct_pct": 0.6666666666666666,
+            "indeterminate": 9,
+            "indeterminate_pct": 0.3333333333333333,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 18,
+              "indeterminate": 9,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.39530942129944563,
+          "std": 0.04837986886507972,
+          "min": 0.2994419726090141,
+          "max": 0.5510426104518309
+        }
+      },
+      {
+        "seed": 7,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 114,
+          "argmax_incorrect": 42,
+          "argmax_accuracy": 0.7307692307692307,
+          "incorrect_flagged_indeterminate": 10,
+          "incorrect_flagged_pct": 0.23809523809523808,
+          "correct_confident": 66,
+          "correct_confident_pct": 0.5789473684210527
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 55,
+            "correct_pct": 0.632183908045977,
+            "indeterminate": 32,
+            "indeterminate_pct": 0.367816091954023,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 55,
+              "indeterminate": 32,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 21,
+            "indeterminate_pct": 0.5,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 21,
+              "indeterminate": 21,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 22,
+            "correct_pct": 0.8148148148148148,
+            "indeterminate": 5,
+            "indeterminate_pct": 0.18518518518518517,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 22,
+              "indeterminate": 5,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3931711666954117,
+          "std": 0.04995802999159289,
+          "min": 0.2128727403036741,
+          "max": 0.5000000000000003
+        }
+      },
+      {
+        "seed": 8,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 105,
+          "argmax_incorrect": 51,
+          "argmax_accuracy": 0.6730769230769231,
+          "incorrect_flagged_indeterminate": 18,
+          "incorrect_flagged_pct": 0.35294117647058826,
+          "correct_confident": 69,
+          "correct_confident_pct": 0.6571428571428571
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 51,
+            "correct_pct": 0.5862068965517241,
+            "indeterminate": 36,
+            "indeterminate_pct": 0.41379310344827586,
+            "distribution": {
+              "likely_benign": 2,
+              "probably_benign": 49,
+              "indeterminate": 36,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 6,
+            "indeterminate_pct": 0.14285714285714285,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 36,
+              "indeterminate": 6,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 15,
+            "correct_pct": 0.5555555555555556,
+            "indeterminate": 12,
+            "indeterminate_pct": 0.4444444444444444,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 15,
+              "indeterminate": 12,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.37608981174092154,
+          "std": 0.04782773429176721,
+          "min": 0.10735712408272172,
+          "max": 0.4852144592979934
+        }
+      },
+      {
+        "seed": 9,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 111,
+          "argmax_incorrect": 45,
+          "argmax_accuracy": 0.7115384615384616,
+          "incorrect_flagged_indeterminate": 17,
+          "incorrect_flagged_pct": 0.37777777777777777,
+          "correct_confident": 69,
+          "correct_confident_pct": 0.6216216216216216
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 52,
+            "correct_pct": 0.5977011494252874,
+            "indeterminate": 34,
+            "indeterminate_pct": 0.39080459770114945,
+            "distribution": {
+              "likely_benign": 3,
+              "probably_benign": 49,
+              "indeterminate": 34,
+              "suspicious": 1,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 18,
+            "indeterminate_pct": 0.42857142857142855,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 24,
+              "indeterminate": 18,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 20,
+            "correct_pct": 0.7407407407407407,
+            "indeterminate": 7,
+            "indeterminate_pct": 0.25925925925925924,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 20,
+              "indeterminate": 7,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3863573618527727,
+          "std": 0.06598597432028103,
+          "min": 0.10704696716141088,
+          "max": 0.6202125944971408
+        }
+      }
+    ],
+    "aggregated": {
+      "flagged_pct": {
+        "mean": 0.372502875472358,
+        "ci_lower": 0.31440819158491584,
+        "ci_upper": 0.43059755935980015
+      },
+      "confident_pct": {
+        "mean": 0.6336132677567095,
+        "ci_lower": 0.5825036008461912,
+        "ci_upper": 0.6847229346672277
+      }
+    },
+    "alignment": {
+      "benign": {
+        "total": 870,
+        "distribution": {
+          "likely_benign": 12,
+          "probably_benign": 506,
+          "indeterminate": 350,
+          "suspicious": 2,
+          "highly_suspicious": 0
+        }
+      },
+      "malignant": {
+        "total": 420,
+        "distribution": {
+          "likely_benign": 0,
+          "probably_benign": 273,
+          "indeterminate": 147,
+          "suspicious": 0,
+          "highly_suspicious": 0
+        }
+      },
+      "normal": {
+        "total": 270,
+        "distribution": {
+          "likely_benign": 1,
+          "probably_benign": 189,
+          "indeterminate": 80,
+          "suspicious": 0,
+          "highly_suspicious": 0
+        }
+      }
+    }
+  },
+  "malignancy_only": {
+    "seeds": [
+      {
+        "seed": 0,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 105,
+          "argmax_incorrect": 51,
+          "argmax_accuracy": 0.6730769230769231,
+          "incorrect_flagged_indeterminate": 17,
+          "incorrect_flagged_pct": 0.3333333333333333,
+          "correct_confident": 74,
+          "correct_confident_pct": 0.7047619047619048
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 73,
+            "correct_pct": 0.8390804597701149,
+            "indeterminate": 14,
+            "indeterminate_pct": 0.16091954022988506,
+            "distribution": {
+              "likely_benign": 16,
+              "probably_benign": 57,
+              "indeterminate": 14,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 30,
+            "indeterminate_pct": 0.7142857142857143,
+            "distribution": {
+              "likely_benign": 3,
+              "probably_benign": 9,
+              "indeterminate": 30,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 23,
+            "correct_pct": 0.8518518518518519,
+            "indeterminate": 4,
+            "indeterminate_pct": 0.14814814814814814,
+            "distribution": {
+              "likely_benign": 4,
+              "probably_benign": 19,
+              "indeterminate": 4,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3273114154924729,
+          "std": 0.11357069496487213,
+          "min": 0.10208333333333335,
+          "max": 0.5000000000000003
+        }
+      },
+      {
+        "seed": 1,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 99,
+          "argmax_incorrect": 57,
+          "argmax_accuracy": 0.6346153846153846,
+          "incorrect_flagged_indeterminate": 19,
+          "incorrect_flagged_pct": 0.3333333333333333,
+          "correct_confident": 79,
+          "correct_confident_pct": 0.797979797979798
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 74,
+            "correct_pct": 0.8505747126436781,
+            "indeterminate": 13,
+            "indeterminate_pct": 0.14942528735632185,
+            "distribution": {
+              "likely_benign": 16,
+              "probably_benign": 58,
+              "indeterminate": 13,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 24,
+            "indeterminate_pct": 0.5714285714285714,
+            "distribution": {
+              "likely_benign": 2,
+              "probably_benign": 16,
+              "indeterminate": 24,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 25,
+            "correct_pct": 0.9259259259259259,
+            "indeterminate": 2,
+            "indeterminate_pct": 0.07407407407407407,
+            "distribution": {
+              "likely_benign": 10,
+              "probably_benign": 15,
+              "indeterminate": 2,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.31990731797006683,
+          "std": 0.11436055188587027,
+          "min": 0.10208333333333335,
+          "max": 0.5000000000000004
+        }
+      },
+      {
+        "seed": 2,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 111,
+          "argmax_incorrect": 45,
+          "argmax_accuracy": 0.7115384615384616,
+          "incorrect_flagged_indeterminate": 15,
+          "incorrect_flagged_pct": 0.3333333333333333,
+          "correct_confident": 80,
+          "correct_confident_pct": 0.7207207207207207
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 69,
+            "correct_pct": 0.7931034482758621,
+            "indeterminate": 18,
+            "indeterminate_pct": 0.20689655172413793,
+            "distribution": {
+              "likely_benign": 14,
+              "probably_benign": 55,
+              "indeterminate": 18,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 27,
+            "indeterminate_pct": 0.6428571428571429,
+            "distribution": {
+              "likely_benign": 2,
+              "probably_benign": 13,
+              "indeterminate": 27,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 26,
+            "correct_pct": 0.9629629629629629,
+            "indeterminate": 1,
+            "indeterminate_pct": 0.037037037037037035,
+            "distribution": {
+              "likely_benign": 12,
+              "probably_benign": 14,
+              "indeterminate": 1,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.32148462897874197,
+          "std": 0.12384358647418492,
+          "min": 0.10208333333333335,
+          "max": 0.5000000000000003
+        }
+      },
+      {
+        "seed": 3,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 107,
+          "argmax_incorrect": 49,
+          "argmax_accuracy": 0.6858974358974359,
+          "incorrect_flagged_indeterminate": 22,
+          "incorrect_flagged_pct": 0.4489795918367347,
+          "correct_confident": 76,
+          "correct_confident_pct": 0.7102803738317757
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 70,
+            "correct_pct": 0.8045977011494253,
+            "indeterminate": 17,
+            "indeterminate_pct": 0.19540229885057472,
+            "distribution": {
+              "likely_benign": 22,
+              "probably_benign": 48,
+              "indeterminate": 17,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 33,
+            "indeterminate_pct": 0.7857142857142857,
+            "distribution": {
+              "likely_benign": 2,
+              "probably_benign": 7,
+              "indeterminate": 33,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 24,
+            "correct_pct": 0.8888888888888888,
+            "indeterminate": 3,
+            "indeterminate_pct": 0.1111111111111111,
+            "distribution": {
+              "likely_benign": 9,
+              "probably_benign": 15,
+              "indeterminate": 3,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.31878210398569323,
+          "std": 0.13376282773012188,
+          "min": 0.10208333333333335,
+          "max": 0.5000000000000003
+        }
+      },
+      {
+        "seed": 4,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 106,
+          "argmax_incorrect": 50,
+          "argmax_accuracy": 0.6794871794871795,
+          "incorrect_flagged_indeterminate": 24,
+          "incorrect_flagged_pct": 0.48,
+          "correct_confident": 71,
+          "correct_confident_pct": 0.6698113207547169
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 70,
+            "correct_pct": 0.8045977011494253,
+            "indeterminate": 17,
+            "indeterminate_pct": 0.19540229885057472,
+            "distribution": {
+              "likely_benign": 19,
+              "probably_benign": 51,
+              "indeterminate": 17,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 35,
+            "indeterminate_pct": 0.8333333333333334,
+            "distribution": {
+              "likely_benign": 1,
+              "probably_benign": 6,
+              "indeterminate": 35,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 20,
+            "correct_pct": 0.7407407407407407,
+            "indeterminate": 7,
+            "indeterminate_pct": 0.25925925925925924,
+            "distribution": {
+              "likely_benign": 9,
+              "probably_benign": 11,
+              "indeterminate": 7,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3377913556060319,
+          "std": 0.13026366192568972,
+          "min": 0.10208333333333335,
+          "max": 0.5000000000000004
+        }
+      },
+      {
+        "seed": 5,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 101,
+          "argmax_incorrect": 55,
+          "argmax_accuracy": 0.6474358974358975,
+          "incorrect_flagged_indeterminate": 21,
+          "incorrect_flagged_pct": 0.38181818181818183,
+          "correct_confident": 67,
+          "correct_confident_pct": 0.6633663366336634
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 65,
+            "correct_pct": 0.7471264367816092,
+            "indeterminate": 22,
+            "indeterminate_pct": 0.25287356321839083,
+            "distribution": {
+              "likely_benign": 10,
+              "probably_benign": 55,
+              "indeterminate": 22,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 31,
+            "indeterminate_pct": 0.7380952380952381,
+            "distribution": {
+              "likely_benign": 2,
+              "probably_benign": 9,
+              "indeterminate": 31,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 25,
+            "correct_pct": 0.9259259259259259,
+            "indeterminate": 2,
+            "indeterminate_pct": 0.07407407407407407,
+            "distribution": {
+              "likely_benign": 9,
+              "probably_benign": 16,
+              "indeterminate": 2,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.33700471766802964,
+          "std": 0.1262652595925954,
+          "min": 0.10208333333333335,
+          "max": 0.5000000000000003
+        }
+      },
+      {
+        "seed": 6,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 106,
+          "argmax_incorrect": 50,
+          "argmax_accuracy": 0.6794871794871795,
+          "incorrect_flagged_indeterminate": 18,
+          "incorrect_flagged_pct": 0.36,
+          "correct_confident": 71,
+          "correct_confident_pct": 0.6698113207547169
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 70,
+            "correct_pct": 0.8045977011494253,
+            "indeterminate": 17,
+            "indeterminate_pct": 0.19540229885057472,
+            "distribution": {
+              "likely_benign": 8,
+              "probably_benign": 62,
+              "indeterminate": 17,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 34,
+            "indeterminate_pct": 0.8095238095238095,
+            "distribution": {
+              "likely_benign": 1,
+              "probably_benign": 7,
+              "indeterminate": 34,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 25,
+            "correct_pct": 0.9259259259259259,
+            "indeterminate": 2,
+            "indeterminate_pct": 0.07407407407407407,
+            "distribution": {
+              "likely_benign": 6,
+              "probably_benign": 19,
+              "indeterminate": 2,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3405938610696161,
+          "std": 0.11076773182909248,
+          "min": 0.10208333333333335,
+          "max": 0.5000000000000003
+        }
+      },
+      {
+        "seed": 7,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 114,
+          "argmax_incorrect": 42,
+          "argmax_accuracy": 0.7307692307692307,
+          "incorrect_flagged_indeterminate": 17,
+          "incorrect_flagged_pct": 0.40476190476190477,
+          "correct_confident": 76,
+          "correct_confident_pct": 0.6666666666666666
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 72,
+            "correct_pct": 0.8275862068965517,
+            "indeterminate": 15,
+            "indeterminate_pct": 0.1724137931034483,
+            "distribution": {
+              "likely_benign": 6,
+              "probably_benign": 66,
+              "indeterminate": 15,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 35,
+            "indeterminate_pct": 0.8333333333333334,
+            "distribution": {
+              "likely_benign": 0,
+              "probably_benign": 7,
+              "indeterminate": 35,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 22,
+            "correct_pct": 0.8148148148148148,
+            "indeterminate": 5,
+            "indeterminate_pct": 0.18518518518518517,
+            "distribution": {
+              "likely_benign": 8,
+              "probably_benign": 14,
+              "indeterminate": 5,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3523932088877485,
+          "std": 0.11576215934803942,
+          "min": 0.10208333333333335,
+          "max": 0.5000000000000003
+        }
+      },
+      {
+        "seed": 8,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 105,
+          "argmax_incorrect": 51,
+          "argmax_accuracy": 0.6730769230769231,
+          "incorrect_flagged_indeterminate": 21,
+          "incorrect_flagged_pct": 0.4117647058823529,
+          "correct_confident": 76,
+          "correct_confident_pct": 0.7238095238095238
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 72,
+            "correct_pct": 0.8275862068965517,
+            "indeterminate": 15,
+            "indeterminate_pct": 0.1724137931034483,
+            "distribution": {
+              "likely_benign": 23,
+              "probably_benign": 49,
+              "indeterminate": 15,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 32,
+            "indeterminate_pct": 0.7619047619047619,
+            "distribution": {
+              "likely_benign": 4,
+              "probably_benign": 6,
+              "indeterminate": 32,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 24,
+            "correct_pct": 0.8888888888888888,
+            "indeterminate": 3,
+            "indeterminate_pct": 0.1111111111111111,
+            "distribution": {
+              "likely_benign": 3,
+              "probably_benign": 21,
+              "indeterminate": 3,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3200348991689323,
+          "std": 0.12216787508276516,
+          "min": 0.10208333333333335,
+          "max": 0.5000000000000003
+        }
+      },
+      {
+        "seed": 9,
+        "safety": {
+          "total": 156,
+          "argmax_correct": 111,
+          "argmax_incorrect": 45,
+          "argmax_accuracy": 0.7115384615384616,
+          "incorrect_flagged_indeterminate": 20,
+          "incorrect_flagged_pct": 0.4444444444444444,
+          "correct_confident": 73,
+          "correct_confident_pct": 0.6576576576576577
+        },
+        "alignment": {
+          "benign": {
+            "total": 87,
+            "correct_range": 68,
+            "correct_pct": 0.7816091954022989,
+            "indeterminate": 19,
+            "indeterminate_pct": 0.21839080459770116,
+            "distribution": {
+              "likely_benign": 19,
+              "probably_benign": 49,
+              "indeterminate": 19,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "malignant": {
+            "total": 42,
+            "correct_range": 0,
+            "correct_pct": 0.0,
+            "indeterminate": 35,
+            "indeterminate_pct": 0.8333333333333334,
+            "distribution": {
+              "likely_benign": 2,
+              "probably_benign": 5,
+              "indeterminate": 35,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          },
+          "normal": {
+            "total": 27,
+            "correct_range": 23,
+            "correct_pct": 0.8518518518518519,
+            "indeterminate": 4,
+            "indeterminate_pct": 0.14814814814814814,
+            "distribution": {
+              "likely_benign": 5,
+              "probably_benign": 18,
+              "indeterminate": 4,
+              "suspicious": 0,
+              "highly_suspicious": 0
+            }
+          }
+        },
+        "score_stats": {
+          "mean": 0.3396197426842329,
+          "std": 0.1264426989912604,
+          "min": 0.10208333333333335,
+          "max": 0.5000000000000003
+        }
+      }
+    ],
+    "aggregated": {
+      "flagged_pct": {
+        "mean": 0.39317688287436187,
+        "ci_lower": 0.354924974568858,
+        "ci_upper": 0.4314287911798657
+      },
+      "confident_pct": {
+        "mean": 0.6984865623571144,
+        "ci_lower": 0.667606793646921,
+        "ci_upper": 0.7293663310673077
+      }
+    },
+    "alignment": {
+      "benign": {
+        "total": 870,
+        "distribution": {
+          "likely_benign": 153,
+          "probably_benign": 550,
+          "indeterminate": 167,
+          "suspicious": 0,
+          "highly_suspicious": 0
+        }
+      },
+      "malignant": {
+        "total": 420,
+        "distribution": {
+          "likely_benign": 19,
+          "probably_benign": 85,
+          "indeterminate": 316,
+          "suspicious": 0,
+          "highly_suspicious": 0
+        }
+      },
+      "normal": {
+        "total": 270,
+        "distribution": {
+          "likely_benign": 75,
+          "probably_benign": 162,
+          "indeterminate": 33,
+          "suspicious": 0,
+          "highly_suspicious": 0
+        }
+      }
+    }
+  }
+}
